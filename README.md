@@ -77,6 +77,8 @@ Source Code:
 ```
 https://github.com/1Dev04/smart-rfq-frontend.git
 ```
+**Flow Structure**
+
 
 ## 🛍️ ABCat Shop
 <p>
@@ -126,8 +128,6 @@ Source Code:
 ```
 https://github.com/1Dev04/shop_app.git
 ```
-**Flow Structure**
-
 
 ## 🚀 ClickNext Co., Ltd. Intern
 <p>
