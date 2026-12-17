@@ -77,7 +77,6 @@ Source Code:
 ```
 https://github.com/1Dev04/smart-rfq-frontend.git
 ```
-**Flow Structure**
 
 ## 🛍️ ABCat Shop
 <p>
@@ -164,6 +163,8 @@ Link presentation :
 ```
 https://drive.google.com/file/d/1oKBXh0VweRcpNrJnKiVO9IPsj8aA9T7V/view?usp=sharing
 ```
+**Flow Structure**
+
 
 ## 🏆 National ITMX – Hack to the Max
 
