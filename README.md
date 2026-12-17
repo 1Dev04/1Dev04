@@ -77,7 +77,7 @@ Source Code:
 ```
 https://github.com/1Dev04/smart-rfq-frontend.git
 ```
-**Flow Structure**
+**System Architecture Diagram**
 <img src="https://github.com/1Dev04/1Dev04/blob/main/FlowStructureSmartRFQ.png" alt="Flow Structure SmartRFQ" width="100%">
 
 
@@ -164,7 +164,7 @@ Link presentation :
 ```
 https://drive.google.com/file/d/1oKBXh0VweRcpNrJnKiVO9IPsj8aA9T7V/view?usp=sharing
 ```
-**Flow Structure**
+**System Architecture Diagram**
 <img src="https://github.com/1Dev04/1Dev04/blob/main/FlowStructureClickNext.png" alt="Flow Structure ClickNext" width="100%">
 
 
