@@ -127,6 +127,8 @@ Source Code:
 ```
 https://github.com/1Dev04/shop_app.git
 ```
+**Flow Structure**
+
 
 ## 🚀 ClickNext Co., Ltd. Intern
 <p>
