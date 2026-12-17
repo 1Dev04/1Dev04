@@ -77,6 +77,7 @@ Source Code:
 ```
 https://github.com/1Dev04/smart-rfq-frontend.git
 ```
+**Flow Structure**
 
 ## 🛍️ ABCat Shop
 <p>
